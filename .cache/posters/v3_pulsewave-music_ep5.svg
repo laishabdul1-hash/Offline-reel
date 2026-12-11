@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c061d"/>
+      <stop offset="55%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1c061d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="640" fill="url(#bgGrad)"/>
+  <rect width="360" height="640" fill="url(#glowGrad)"/>
+  <circle cx="39" cy="106" r="1.8" fill="#38bdf8" opacity="0.22"/><circle cx="92" cy="233" r="2.9" fill="#38bdf8" opacity="0.22"/><circle cx="145" cy="361" r="4.0" fill="#38bdf8" opacity="0.22"/><circle cx="198" cy="488" r="1.8" fill="#38bdf8" opacity="0.22"/><circle cx="251" cy="462" r="2.9" fill="#38bdf8" opacity="0.22"/><circle cx="304" cy="589" r="4.0" fill="#38bdf8" opacity="0.22"/><circle cx="17" cy="117" r="1.8" fill="#38bdf8" opacity="0.22"/><circle cx="70" cy="244" r="2.9" fill="#38bdf8" opacity="0.22"/><circle cx="123" cy="218" r="4.0" fill="#38bdf8" opacity="0.22"/><circle cx="176" cy="345" r="1.8" fill="#38bdf8" opacity="0.22"/><circle cx="229" cy="473" r="2.9" fill="#38bdf8" opacity="0.22"/><circle cx="282" cy="600" r="4.0" fill="#38bdf8" opacity="0.22"/><circle cx="335" cy="574" r="1.8" fill="#38bdf8" opacity="0.22"/><circle cx="48" cy="101" r="2.9" fill="#38bdf8" opacity="0.22"/>
+  <rect x="28" y="38" width="96" height="5" rx="2.5" fill="#64748b"/><rect x="132" y="38" width="96" height="5" rx="2.5" fill="#ec4899"/><rect x="236" y="38" width="96" height="5" rx="2.5" fill="#1e293b"/>
+
+  <text x="28" y="68" fill="#38bdf8" font-family="sans-serif" font-size="12" font-weight="bold" letter-spacing="1">MUSIC &amp; SONGS</text>
+  <text x="28" y="96" fill="#ffffff" font-family="sans-serif" font-size="21" font-weight="bold">Electric Sunrise Drop</text>
+  <text x="28" y="118" fill="#cbd5e1" font-family="sans-serif" font-size="12">Festival EDM Bass &amp; Lead Synth · 126 BPM</text>
+
+  <!-- Active Scene Badge -->
+  <rect x="28" y="132" width="304" height="30" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ec4899" stroke-opacity="0.45"/>
+  <text x="180" y="152" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">DROP: Laser Stage!</text>
+
+  <!-- Main Animated Stage -->
+  
+          <circle cx="180" cy="260" r="87.2" fill="#09090b" stroke="#ec4899" stroke-width="5"/>
+          <circle cx="180" cy="260" r="64" fill="none" stroke="#334155" stroke-width="2"/>
+          <circle cx="180" cy="260" r="44" fill="none" stroke="#475569" stroke-width="2"/>
+          <circle cx="180" cy="260" r="26" fill="#38bdf8"/>
+          <circle cx="180" cy="260" r="7" fill="#09090b"/>
+          <line x1="180" y1="260" x2="225.5" y2="209.5" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+          <rect x="42" y="385.1" width="12" height="44.9" rx="6" fill="#ec4899"/><rect x="62" y="367.0" width="12" height="63.0" rx="6" fill="#38bdf8"/><rect x="82" y="326.2" width="12" height="103.8" rx="6" fill="#ec4899"/><rect x="102" y="317.2" width="12" height="112.8" rx="6" fill="#38bdf8"/><rect x="122" y="343.5" width="12" height="86.5" rx="6" fill="#ec4899"/><rect x="142" y="394.6" width="12" height="35.4" rx="6" fill="#38bdf8"/><rect x="162" y="358.6" width="12" height="71.4" rx="6" fill="#ec4899"/><rect x="182" y="322.2" width="12" height="107.8" rx="6" fill="#38bdf8"/><rect x="202" y="319.2" width="12" height="110.8" rx="6" fill="#ec4899"/><rect x="222" y="350.8" width="12" height="79.2" rx="6" fill="#38bdf8"/><rect x="242" y="403.9" width="12" height="26.1" rx="6" fill="#ec4899"/><rect x="262" y="350.7" width="12" height="79.3" rx="6" fill="#38bdf8"/><rect x="282" y="319.2" width="12" height="110.8" rx="6" fill="#ec4899"/><rect x="302" y="322.3" width="12" height="107.7" rx="6" fill="#38bdf8"/>
+        
+
+  <!-- Fact / Lyric Banner -->
+  <rect x="28" y="492" width="304" height="44" rx="12" fill="#ec4899" fill-opacity="0.16" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="180" y="519" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">♪ ELECTRIC SUNRISE DROP! ♪</text>
+
+  <!-- Mini Playback Progress Bar -->
+  <rect x="28" y="550" width="304" height="4" rx="2" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="28" y="550" width="121.6" height="4" rx="2" fill="#38bdf8"/>
+</svg>

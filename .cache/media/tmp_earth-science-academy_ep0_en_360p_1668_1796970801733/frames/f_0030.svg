@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="55%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#071426" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="640" fill="url(#bgGrad)"/>
+  <rect width="360" height="640" fill="url(#glowGrad)"/>
+  <circle cx="39" cy="87" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="92" cy="206" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="145" cy="325" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="198" cy="444" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="251" cy="443" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="304" cy="562" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="17" cy="81" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="70" cy="200" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="123" cy="199" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="176" cy="318" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="229" cy="437" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="282" cy="556" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="335" cy="555" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="48" cy="74" r="2.9" fill="#f97316" opacity="0.22"/>
+  <rect x="28" y="38" width="96" height="5" rx="2.5" fill="#38bdf8"/><rect x="132" y="38" width="96" height="5" rx="2.5" fill="#1e293b"/><rect x="236" y="38" width="96" height="5" rx="2.5" fill="#1e293b"/>
+
+  <text x="28" y="68" fill="#f97316" font-family="sans-serif" font-size="12" font-weight="bold" letter-spacing="1">STUDY &amp; SCIENCE</text>
+  <text x="28" y="96" fill="#ffffff" font-family="sans-serif" font-size="21" font-weight="bold">Inside Earth&#x27;s 4 Layers</text>
+  <text x="28" y="118" fill="#cbd5e1" font-family="sans-serif" font-size="12">Crust, Mantle, Liquid Outer Core &amp; Solid Inn</text>
+
+  <!-- Active Scene Badge -->
+  <rect x="28" y="132" width="304" height="30" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="180" y="152" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">1. Outer Crust</text>
+
+  <!-- Main Animated Stage -->
+  
+              <circle cx="180" cy="310" r="118" fill="#0ea5e9" stroke="#38bdf8" stroke-width="4"/>
+              <path d="M110,260 Q145,235 170,275 T210,320 Q165,360 120,335 Z" fill="#22c55e" opacity="0.9"/>
+              <path d="M210,245 Q255,250 265,295 Q240,320 220,290 Z" fill="#22c55e" opacity="0.88"/>
+              <ellipse cx="180" cy="310" rx="132" ry="38" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="6 6" transform="rotate(131.2 180 310)" opacity="0.65"/>
+              <text x="180" y="470" text-anchor="middle" fill="#e0f2fe" font-size="16" font-weight="bold">PLANET EARTH · R = 6,371 KM</text>
+            
+
+  <!-- Fact / Lyric Banner -->
+  <rect x="28" y="492" width="304" height="44" rx="12" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="180" y="519" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Crust: 5–70 km</text>
+
+  <!-- Mini Playback Progress Bar -->
+  <rect x="28" y="550" width="304" height="4" rx="2" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="28" y="550" width="95.0" height="4" rx="2" fill="#f97316"/>
+</svg>

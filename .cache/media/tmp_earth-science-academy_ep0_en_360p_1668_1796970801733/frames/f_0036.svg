@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="55%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#071426" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="640" fill="url(#bgGrad)"/>
+  <rect width="360" height="640" fill="url(#glowGrad)"/>
+  <circle cx="39" cy="101" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="92" cy="226" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="145" cy="351" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="198" cy="476" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="251" cy="457" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="304" cy="582" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="17" cy="107" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="70" cy="232" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="123" cy="213" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="176" cy="338" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="229" cy="463" r="2.9" fill="#f97316" opacity="0.22"/><circle cx="282" cy="588" r="4.0" fill="#f97316" opacity="0.22"/><circle cx="335" cy="569" r="1.8" fill="#f97316" opacity="0.22"/><circle cx="48" cy="94" r="2.9" fill="#f97316" opacity="0.22"/>
+  <rect x="28" y="38" width="96" height="5" rx="2.5" fill="#64748b"/><rect x="132" y="38" width="96" height="5" rx="2.5" fill="#38bdf8"/><rect x="236" y="38" width="96" height="5" rx="2.5" fill="#1e293b"/>
+
+  <text x="28" y="68" fill="#f97316" font-family="sans-serif" font-size="12" font-weight="bold" letter-spacing="1">STUDY &amp; SCIENCE</text>
+  <text x="28" y="96" fill="#ffffff" font-family="sans-serif" font-size="21" font-weight="bold">Inside Earth&#x27;s 4 Layers</text>
+  <text x="28" y="118" fill="#cbd5e1" font-family="sans-serif" font-size="12">Crust, Mantle, Liquid Outer Core &amp; Solid Inn</text>
+
+  <!-- Active Scene Badge -->
+  <rect x="28" y="132" width="304" height="30" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="180" y="152" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">2. Magma Mantle</text>
+
+  <!-- Main Animated Stage -->
+  
+              <circle cx="180" cy="310" r="120" fill="#1e293b" stroke="#64748b" stroke-width="5"/>
+              <circle cx="180" cy="310" r="108" fill="#ea580c"/>
+              <circle cx="180" cy="310" r="68" fill="#f59e0b"/>
+              <circle cx="180" cy="310" r="36.9" fill="#fef08a"/>
+              <path d="M180,310 L180,188 A122,122 0 0,1 285,372 Z" fill="#0b132b" opacity="0.82"/>
+              <line x1="180" y1="310" x2="270.9" y2="235" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 4"/>
+              <text x="278" y="226" fill="#94a3b8" font-size="13" font-weight="bold">CRUST</text>
+              <line x1="220" y1="280" x2="275" y2="270" stroke="#fb923c" stroke-width="2"/>
+              <text x="280" y="274" fill="#fb923c" font-size="13" font-weight="bold">MANTLE</text>
+              <line x1="195" y1="315" x2="272" y2="338" stroke="#fde047" stroke-width="2"/>
+              <text x="276" y="342" fill="#fde047" font-size="13" font-weight="bold">CORE</text>
+            
+
+  <!-- Fact / Lyric Banner -->
+  <rect x="28" y="492" width="304" height="44" rx="12" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="180" y="519" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Mantle: Convection Flow</text>
+
+  <!-- Mini Playback Progress Bar -->
+  <rect x="28" y="550" width="304" height="4" rx="2" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="28" y="550" width="114.0" height="4" rx="2" fill="#f97316"/>
+</svg>

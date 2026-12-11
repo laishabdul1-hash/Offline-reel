@@ -1,0 +1,6 @@
+{
+  "name": "INFINITE REELS",
+  "description": "High-speed offline vertical video platform with unlimited Shorts browsing, custom batch downloads, and genuine offline playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#091524"/>
+      <stop offset="55%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#091524" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="360" height="640" fill="url(#bgGrad)"/>
+  <rect width="360" height="640" fill="url(#glowGrad)"/>
+  <circle cx="39" cy="29" r="1.8" fill="#818cf8" opacity="0.22"/><circle cx="92" cy="122" r="2.9" fill="#818cf8" opacity="0.22"/><circle cx="145" cy="215" r="4.0" fill="#818cf8" opacity="0.22"/><circle cx="198" cy="308" r="1.8" fill="#818cf8" opacity="0.22"/><circle cx="251" cy="385" r="2.9" fill="#818cf8" opacity="0.22"/><circle cx="304" cy="478" r="4.0" fill="#818cf8" opacity="0.22"/><circle cx="17" cy="571" r="1.8" fill="#818cf8" opacity="0.22"/><circle cx="70" cy="64" r="2.9" fill="#818cf8" opacity="0.22"/><circle cx="123" cy="141" r="4.0" fill="#818cf8" opacity="0.22"/><circle cx="176" cy="234" r="1.8" fill="#818cf8" opacity="0.22"/><circle cx="229" cy="327" r="2.9" fill="#818cf8" opacity="0.22"/><circle cx="282" cy="420" r="4.0" fill="#818cf8" opacity="0.22"/><circle cx="335" cy="497" r="1.8" fill="#818cf8" opacity="0.22"/><circle cx="48" cy="590" r="2.9" fill="#818cf8" opacity="0.22"/>
+  <rect x="28" y="38" width="96" height="5" rx="2.5" fill="#22d3ee"/><rect x="132" y="38" width="96" height="5" rx="2.5" fill="#1e293b"/><rect x="236" y="38" width="96" height="5" rx="2.5" fill="#1e293b"/>
+
+  <text x="28" y="68" fill="#818cf8" font-family="sans-serif" font-size="12" font-weight="bold" letter-spacing="1">TECH &amp; ENGINEERING</text>
+  <text x="28" y="96" fill="#ffffff" font-family="sans-serif" font-size="21" font-weight="bold">How Electric Motors Spin</text>
+  <text x="28" y="118" fill="#cbd5e1" font-family="sans-serif" font-size="12">Rotating magnetic fields chasing permanent m</text>
+
+  <!-- Active Scene Badge -->
+  <rect x="28" y="132" width="304" height="30" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="180" y="152" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">1. Stator Coils</text>
+
+  <!-- Main Animated Stage -->
+  
+          <rect x="115" y="195" width="130" height="175" rx="14" fill="#1e293b" stroke="#22d3ee" stroke-width="4"/>
+          <rect x="130" y="222.9" width="100" height="44" rx="8" fill="#94a3b8" stroke="#e2e8f0" stroke-width="2"/>
+          <line x1="180" y1="266.9" x2="180" y2="395" stroke="#818cf8" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="180" cy="405" r="28" fill="none" stroke="#22d3ee" stroke-width="5" stroke-dasharray="12 6" transform="rotate(55.0 180 405)"/>
+          
+        
+
+  <!-- Fact / Lyric Banner -->
+  <rect x="28" y="492" width="304" height="44" rx="12" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="180" y="519" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Copper Coils Flip</text>
+
+  <!-- Mini Playback Progress Bar -->
+  <rect x="28" y="550" width="304" height="4" rx="2" fill="#ffffff" fill-opacity="0.15"/>
+  <rect x="28" y="550" width="12.7" height="4" rx="2" fill="#818cf8"/>
+</svg>

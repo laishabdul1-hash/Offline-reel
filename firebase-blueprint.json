@@ -1,0 +1,214 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile summary",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "createdAt", "updatedAt"]
+    },
+    "UserPreferences": {
+      "title": "UserPreferences",
+      "description": "Download engine and offline playback preferences",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "autoDownload": { "type": "boolean" },
+        "downloadAllChannels": { "type": "boolean" },
+        "autoDownloadNewVideos": { "type": "boolean" },
+        "wifiOnly": { "type": "boolean" },
+        "allowMobileData": { "type": "boolean" },
+        "maxStorageMb": { "type": "number" },
+        "defaultQuality": {
+          "type": "string",
+          "enum": ["144p", "240p", "360p", "480p", "original"],
+          "maxLength": 16
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["en", "hi", "es", "fr", "ja"],
+          "maxLength": 8
+        },
+        "lowDataMode": { "type": "boolean" },
+        "maxSimultaneousDownloads": { "type": "number" },
+        "autoRetry": { "type": "boolean" },
+        "pauseOnLowBattery": { "type": "boolean" },
+        "pauseOnLowStorage": { "type": "boolean" },
+        "offlineMode": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "autoDownload",
+        "downloadAllChannels",
+        "autoDownloadNewVideos",
+        "wifiOnly",
+        "allowMobileData",
+        "maxStorageMb",
+        "defaultQuality",
+        "lowDataMode",
+        "maxSimultaneousDownloads",
+        "autoRetry",
+        "pauseOnLowBattery",
+        "pauseOnLowStorage",
+        "offlineMode",
+        "updatedAt"
+      ]
+    },
+    "ChannelSubscription": {
+      "title": "ChannelSubscription",
+      "description": "Authorized channel added to the user's library",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "channelId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "handle": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "sourceUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "sourceType": {
+          "type": "string",
+          "enum": ["studio", "peertube", "archive", "rss", "direct"],
+          "maxLength": 24
+        },
+        "avatarUrl": { "type": "string", "maxLength": 500 },
+        "description": { "type": "string", "maxLength": 500 },
+        "totalAvailableCount": { "type": "number" },
+        "selectedQuantity": { "type": "number" },
+        "selectedQuality": {
+          "type": "string",
+          "enum": ["144p", "240p", "360p", "480p", "original"],
+          "maxLength": 16
+        },
+        "addedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "channelId",
+        "name",
+        "handle",
+        "sourceUrl",
+        "sourceType",
+        "totalAvailableCount",
+        "selectedQuantity",
+        "selectedQuality",
+        "addedAt",
+        "updatedAt"
+      ]
+    },
+    "VideoInteraction": {
+      "title": "VideoInteraction",
+      "description": "Likes, favorites, and watch progress per video",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "videoId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "channelId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "liked": { "type": "boolean" },
+        "favorited": { "type": "boolean" },
+        "watchProgressSec": { "type": "number" },
+        "lastWatchedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "channelId", "liked", "favorited", "watchProgressSec", "lastWatchedAt"]
+    },
+    "VideoComment": {
+      "title": "VideoComment",
+      "description": "Local & synced comment on a short",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "videoId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "text": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "authorName", "text", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile document"
+    },
+    "/users/{userId}/preferences/{prefId}": {
+      "schema": { "$ref": "#/entities/UserPreferences" },
+      "description": "User download and playback preferences"
+    },
+    "/users/{userId}/channels/{channelId}": {
+      "schema": { "$ref": "#/entities/ChannelSubscription" },
+      "description": "Channels subscribed to by the user"
+    },
+    "/users/{userId}/videoInteractions/{videoId}": {
+      "schema": { "$ref": "#/entities/VideoInteraction" },
+      "description": "Per-video likes, favorites, and watch position"
+    },
+    "/users/{userId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/VideoComment" },
+      "description": "User comments on Shorts"
+    }
+  }
+}
